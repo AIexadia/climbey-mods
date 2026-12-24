@@ -20,7 +20,7 @@ Windows may say "Windows protected your PC", because the program is not signed w
 | Smooth Turning | Comfort page | Turn smoothly instead of in 45 degree steps |
 | Snowball Launcher | Mods page | A launcher you take from behind your head, in online rooms that allow snowballs |
 | Web Slinging | Mods page | Shoot webs and swing, also from other players |
-| Portal Gun | Mods page | Place two portals and go through them |
+| Portal Gun | Mods page | Place two portals and go through them, also through your friends' portals |
 | Stamina Mode | Mods page | Holding on costs stamina, and you can place pitons to rest or as checkpoints |
 | Tablet Menu | Always on | Replaces Climbey's own menu with a tablet |
 | Wrist Menu | Always on | Look at the back of your wrist to switch tools on and off |
