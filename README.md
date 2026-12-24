@@ -5,7 +5,7 @@ Mods for the VR game [Climbey](https://store.steampowered.com/app/520010), and a
 ## Install
 
 1. Close Climbey.
-2. Download [ClimbeyModUpdater.exe](https://github.com/AIexadia/climbey-mods/releases/latest/download/ClimbeyModUpdater.exe) and open it.
+2. Download [ClimbeyModUpdater.exe](https://github.com/AIexadia/climbey-mods/raw/main/release/ClimbeyModUpdater.exe) and open it.
 3. Untick any mod you don't want, then press **Install**.
 
 That is all. After this, the mods update by themselves each time you start Climbey from Steam. You can delete the downloaded file.
