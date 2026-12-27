@@ -41,7 +41,7 @@ If you installed the mods before with `ClimbeyModUpdater.exe`, you normally don'
 | Block Looks | On from the start | New textures and skies in three looks. Only you see it |
 | Game Feel | On from the start | Wind and speed lines when you are fast, touches you can feel, and soft thuds and dust when you land |
 | No Flicker | Always on | Stops the flickering where blocks of different kinds overlap |
-| Force Shield | Mods page | Stops shots that stun, and sends them back. Press the walk and menu button of one hand together |
+| Force Shield | Mods page | Stops shots that stun and other players' snowballs, and sends them back. Press the walk and menu button of one hand together |
 | Host Settings | Off until the host turns it on under Mods, Systems | Online: everyone in the lobby plays with the host's mod settings. Everyone needs it |
 | Water | Always on | Real water to swim in, in levels that have it. Open hands push the water, closed hands slip through |
 | Characters | On from the start | Characters with speech boxes in levels, in place of signs. You can also throw them |
