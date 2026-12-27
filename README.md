@@ -43,6 +43,7 @@ If you installed the mods before with `ClimbeyModUpdater.exe`, you normally don'
 | No Flicker | Always on | Stops the flickering where blocks of different kinds overlap |
 | Force Shield | Mods page | Stops shots that stun and other players' snowballs, and sends them back. Press the walk and menu button of one hand together |
 | Host Settings | Off until the host turns it on under Mods, Systems | Online: everyone in the lobby plays with the host's mod settings. Everyone needs it |
+| Pitch Black | Off until the host turns it on under Mods, Systems | The whole level goes pitch black, and players find their way with headlamps. Works alone too. Everyone needs it |
 | Water | Always on | Real water to swim in, in levels that have it. Open hands push the water, closed hands slip through |
 | Characters | On from the start | Characters with speech boxes in levels, in place of signs. You can also throw them |
 | Desktop Mode | Asks you when no headset is connected | Play with keyboard and mouse, also online with friends in VR. On a PC with a headset, write `-desktop` in Steam under Climbey > Properties > Launch options, and it starts that way every time. Without that, it does nothing when a headset is connected |
