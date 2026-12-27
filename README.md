@@ -45,7 +45,7 @@ If you installed the mods before with `ClimbeyModUpdater.exe`, you normally don'
 | Host Settings | Off until the host turns it on under Mods, Systems | Online: everyone in the lobby plays with the host's mod settings. Everyone needs it |
 | Water | Always on | Real water to swim in, in levels that have it. Open hands push the water, closed hands slip through |
 | Characters | On from the start | Characters with speech boxes in levels, in place of signs. You can also throw them |
-| Desktop Mode | Asks you when no headset is connected | Play with keyboard and mouse, also online with friends in VR. With a headset it does nothing |
+| Desktop Mode | Asks you when no headset is connected | Play with keyboard and mouse, also online with friends in VR. On a PC with a headset, write `-desktop` in Steam under Climbey > Properties > Launch options, and it starts that way every time. Without that, it does nothing when a headset is connected |
 | Firm Grip | On from the start | Hands no longer let go while you are still holding on |
 | Performance | On from the start | Smoother frames and faster level loading, with the same picture |
 | Stream Camera | On from the start | Climbey's own camera for the desktop window now follows you like in a third-person game |
